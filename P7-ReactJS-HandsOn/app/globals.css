@@ -1,0 +1,35 @@
+:root {
+  --utama: hsl(144, 60%, 40%);
+}
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  padding: 24px;
+  font-family: sans-serif;
+  line-height: 1.6;
+}
+input {
+  padding: 6px 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  margin-top: 4px;
+}
+button {
+  padding: 6px 14px;
+  border-radius: 6px;
+  border: 1px solid var(--utama);
+  background: white;
+  cursor: pointer;
+}
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+[role="alert"] {
+  color: #8c1515;
+  margin: 4px 0 0;
+}
