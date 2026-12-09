@@ -17,15 +17,15 @@ def cetak_matkul_sks_3() -> None:
 
 
 def tambah_matkul(kode: str, nama: str, sks: int) -> None:
-    """Nomor 3 & 4: Tambah satu mata kuliah baru ke tabel matkul."""
+    """Nomor 3: Tambah satu mata kuliah DENGAN db.commit()."""
     with Session(engine) as db:
         matkul_baru = Matkul(kode=kode, nama=nama, sks=sks)
         db.add(matkul_baru)
 
-        db.commit()
+        # db.commit()  # Nomor 4: dihapus/dikomentari, data tidak tersimpan
         print(f"Berhasil menambahkan: {kode} - {nama} ({sks} SKS)")
 
 
 if __name__ == "__main__":
+    tambah_matkul("IF25-22100", "Kecerdasan Buatan", 3)
     cetak_matkul_sks_3()
-
