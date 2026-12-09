@@ -12,6 +12,7 @@ class Matkul(Base):
     kode: Mapped[str] = mapped_column(String(12), unique=True, nullable=False)
     nama: Mapped[str] = mapped_column(Text, nullable=False)
     sks: Mapped[int] = mapped_column(Integer, nullable=False)
+    deskripsi: Mapped[str | None] = mapped_column(Text, nullable=True)
 
     def __repr__(self) -> str:
         return f"<Matkul id={self.id} kode={self.kode!r} nama={self.nama!r} sks={self.sks}>"
